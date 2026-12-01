@@ -165,7 +165,7 @@
 
 ### 4. 🔍 Edge Detection
 
-Implementation of algorithms for detecting boundaries and structural features.
+**Implementation of algorithms for detecting boundaries and structural features.**
 
 | Program | Description |
 |---|---|
