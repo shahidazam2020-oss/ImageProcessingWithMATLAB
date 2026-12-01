@@ -67,7 +67,7 @@
 
 **Digital Image Processing with MATLAB** is a collection of practical MATLAB programs developed to explore and implement fundamental concepts of Digital Image Processing.
 
-This repository demonstrates how digital images can be enhanced, transformed, filtered, segmented, compressed, and analyzed using mathematical operations and image processing algorithms.
+**This repository demonstrates how digital images can be enhanced, transformed, filtered, segmented, compressed, and analyzed using mathematical operations and image processing algorithms.**
 
 It includes implementations of several important techniques, such as:
 
