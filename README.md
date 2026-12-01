@@ -241,7 +241,7 @@
 
 ### 10. 🌈 Color Image Processing
 
-Techniques for analyzing and manipulating color information.
+**Techniques for analyzing and manipulating color information.**
 
 | Program | Description |
 |---|---|
