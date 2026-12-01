@@ -192,7 +192,7 @@
 
 ### 6. 📐 Frequency-Domain Processing
 
-Techniques for analyzing and processing images in the frequency domain.
+**Techniques for analyzing and processing images in the frequency domain.**
 
 | Program | Description |
 |---|---|
