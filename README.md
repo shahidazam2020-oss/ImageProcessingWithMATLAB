@@ -140,7 +140,7 @@
 
 ### 2. ⚫ Image Thresholding
 
-Methods for converting images into binary representations and separating foreground objects from backgrounds.
+**Methods for converting images into binary representations and separating foreground objects from backgrounds.**
 
 | Program | Description |
 |---|---|
