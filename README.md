@@ -69,7 +69,7 @@
 
 **This repository demonstrates how digital images can be enhanced, transformed, filtered, segmented, compressed, and analyzed using mathematical operations and image processing algorithms.**
 
-It includes implementations of several important techniques, such as:
+**It includes implementations of several important techniques, such as:**
 
 - Image enhancement and restoration
 - Brightness and contrast adjustment
