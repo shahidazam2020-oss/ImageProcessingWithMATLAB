@@ -202,7 +202,7 @@
 
 ### 7. 🗜️ Image Compression
 
-Programs for exploring image compression, file sizes, and compression techniques.
+**Programs for exploring image compression, file sizes, and compression techniques.**
 
 | Program | Description |
 |---|---|
