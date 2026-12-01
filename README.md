@@ -296,7 +296,7 @@ ImageProcessingWithMATLAB/
 └── README.md
 ```
 
-*This is a conceptual grouping of the repository contents, not a claim that these folders already exist.*
+**This is a conceptual grouping of the repository contents, not a claim that these folders already exist.**
 
 ---
 
