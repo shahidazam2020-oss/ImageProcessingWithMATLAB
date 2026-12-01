@@ -355,7 +355,7 @@ cd ImageProcessingWithMATLAB
 
 ### Step 3: Open MATLAB
 
-Launch MATLAB and open the cloned repository directory.
+**Launch MATLAB and open the cloned repository directory.**
 
 ### Step 4: Select a MATLAB Program
 
