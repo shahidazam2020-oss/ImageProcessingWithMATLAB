@@ -329,7 +329,7 @@ ImageProcessingWithMATLAB/
      Output Visualization
 ```
 
-Individual programs may use different steps depending on the image processing technique being demonstrated.
+**Individual programs may use different steps depending on the image processing technique being demonstrated.**
 
 ---
 
