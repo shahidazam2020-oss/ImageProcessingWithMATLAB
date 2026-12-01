@@ -372,7 +372,7 @@ FrequencyDomainFiltering.m
 
 Open the selected `.m` file in MATLAB and click **Run**.
 
-Some programs require input images or specific MATLAB toolboxes. Ensure the required files and dependencies are available before execution.
+**Some programs require input images or specific MATLAB toolboxes. Ensure the required files and dependencies are available before execution.**
 
 ---
 
