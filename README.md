@@ -378,7 +378,7 @@ Open the selected `.m` file in MATLAB and click **Run**.
 
 ## ▶️ Running the Programs
 
-You can also execute a MATLAB script from the MATLAB Command Window:
+**You can also execute a MATLAB script from the MATLAB Command Window:**
 
 ```matlab
 run('HarrisDetector.m');
