@@ -122,7 +122,7 @@ The primary objectives of this repository are:
 
 ## 🧠 Concepts and Implementations
 
-The repository covers several major areas of Digital Image Processing.
+**The repository covers several major areas of Digital Image Processing.**
 
 ### 1. 🖼️ Image Enhancement
 
