@@ -302,7 +302,7 @@ ImageProcessingWithMATLAB/
 
 ## ⚙️ Processing Workflow
 
-The general workflow followed by the practical programs is:
+**The general workflow followed by the practical programs is:**
 
 ```text
        Input Image
