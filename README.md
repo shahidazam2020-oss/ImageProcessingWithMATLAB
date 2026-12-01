@@ -227,7 +227,7 @@
 
 ### 9. 📏 Image Resizing and Geometric Transformations
 
-Programs for changing image dimensions and orientation.
+**Programs for changing image dimensions and orientation.**
 
 | Program | Description |
 |---|---|
