@@ -253,7 +253,7 @@
 
 ### 11. 🔎 Additional Image Processing Techniques
 
-The repository also contains practical implementations of:
+**The repository also contains practical implementations of:**
 
 - Image property inspection
 - Image conversion
