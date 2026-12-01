@@ -84,7 +84,7 @@
 - Image resizing and geometric transformations
 - Object detection and template matching
 
-The repository serves as a practical learning resource for students, developers, and individuals interested in MATLAB programming, computer vision, and image analysis.
+**The repository serves as a practical learning resource for students, developers, and individuals interested in MATLAB programming, computer vision, and image analysis.**
 
 ---
 
