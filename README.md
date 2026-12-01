@@ -217,7 +217,7 @@ Programs for exploring image compression, file sizes, and compression techniques
 
 ### 8. ✨ Feature Detection and Extraction
 
-Methods for identifying important points and features within images.
+**Methods for identifying important points and features within images.**
 
 | Program | Description |
 |---|---|
