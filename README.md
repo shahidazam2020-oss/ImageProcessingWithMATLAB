@@ -384,7 +384,7 @@ You can also execute a MATLAB script from the MATLAB Command Window:
 run('HarrisDetector.m');
 ```
 
-For image-based programs, use the required input image in the working directory or update the image path inside the script.
+**For image-based programs, use the required input image in the working directory or update the image path inside the script.**
 
 Example:
 
