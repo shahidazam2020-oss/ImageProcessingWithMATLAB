@@ -178,7 +178,7 @@
 
 ### 5. 🔬 Morphological Image Processing
 
-Operations used to analyze and modify image structures.
+**Operations used to analyze and modify image structures.**
 
 | Program | Description |
 |---|---|
