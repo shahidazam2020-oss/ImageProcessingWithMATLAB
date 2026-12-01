@@ -126,7 +126,7 @@
 
 ### 1. 🖼️ Image Enhancement
 
-Techniques for improving image appearance and visual quality.
+**Techniques for improving image appearance and visual quality.**
 
 | Program | Description |
 |---|---|
