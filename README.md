@@ -269,7 +269,7 @@
 
 ## 📂 Repository Contents
 
-The repository includes MATLAB source files, supporting images, and academic practical material.
+**The repository includes MATLAB source files, supporting images, and academic practical material.**
 
 ```text
 ImageProcessingWithMATLAB/
