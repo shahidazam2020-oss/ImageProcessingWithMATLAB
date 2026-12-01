@@ -153,7 +153,7 @@
 
 ### 3. 🎨 Image Segmentation
 
-Techniques for separating meaningful regions or objects within an image.
+**Techniques for separating meaningful regions or objects within an image.**
 
 | Program | Description |
 |---|---|
