@@ -420,7 +420,7 @@ title('Input Image');
 
 ## 🌐 Applications
 
-The techniques demonstrated in this repository are foundational to several areas of computing and engineering.
+**The techniques demonstrated in this repository are foundational to several areas of computing and engineering.**
 
 | Application Area | Relevance |
 |---|---|
