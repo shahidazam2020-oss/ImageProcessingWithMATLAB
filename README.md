@@ -523,7 +523,7 @@ Please contact the repository owner before redistributing or reusing the source 
 
 ## ⭐ Support This Repository
 
-If you find these MATLAB implementations useful for learning Digital Image Processing:
+**If you find these MATLAB implementations useful for learning Digital Image Processing:**
 
 **⭐ Star the Repository | 🍴 Fork the Project | 💡 Share Your Feedback**
 
