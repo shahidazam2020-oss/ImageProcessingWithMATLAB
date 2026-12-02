@@ -513,7 +513,7 @@ You can also use the GitHub Issues section to report problems or suggest new fea
 
 ## 📜 License
 
-No dedicated license file is currently listed in this repository.
+**No dedicated license file is currently listed in this repository.**
 
 Please contact the repository owner before redistributing or reusing the source code.
 
