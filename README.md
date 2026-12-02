@@ -507,7 +507,7 @@ To contribute:
 3. Implement your changes.
 4. Submit a pull request.
 
-You can also use the GitHub Issues section to report problems or suggest new features.
+**You can also use the GitHub Issues section to report problems or suggest new features.**
 
 ---
 
