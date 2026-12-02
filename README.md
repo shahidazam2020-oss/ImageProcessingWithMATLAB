@@ -447,7 +447,7 @@ title('Input Image');
 
 ## 🔮 Future Improvements
 
-Potential improvements to this repository include:
+**Potential improvements to this repository include:**
 
 - [ ] Organize MATLAB files into topic-based directories.
 - [ ] Add comments and documentation to individual scripts.
