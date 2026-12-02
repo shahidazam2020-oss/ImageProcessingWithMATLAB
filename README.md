@@ -531,6 +531,6 @@ To contribute:
 
 **Built with MATLAB | Focused on Digital Image Processing and Computer Vision**
 
-*Learning algorithms through practical implementation.*
+**Learning algorithms through practical implementation.**
 
 </div>
