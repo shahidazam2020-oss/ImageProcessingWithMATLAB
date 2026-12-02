@@ -498,7 +498,7 @@ Institute of Management Sciences, Peshawar, Pakistan.
 
 ## 🤝 Contributions
 
-Suggestions, corrections, and improvements are welcome.
+**Suggestions, corrections, and improvements are welcome.**
 
 To contribute:
 
