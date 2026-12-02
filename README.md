@@ -398,7 +398,7 @@ title('Input Image');
 
 ## 📊 Learning Outcomes
 
-Through the practical implementations in this repository, the following concepts can be explored:
+**Through the practical implementations in this repository, the following concepts can be explored:**
 
 - Digital image representation
 - Grayscale and binary image processing
