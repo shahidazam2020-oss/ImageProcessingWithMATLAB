@@ -477,7 +477,7 @@ This repository represents practical work and experimentation with fundamental D
 
 ### 🔬 Research Interests
 
-`Artificial Intelligence`
+`Artificial Intelligence` · `Machine Learning`
 
 ---
 
