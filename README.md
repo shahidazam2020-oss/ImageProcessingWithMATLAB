@@ -477,7 +477,7 @@ This repository represents practical work and experimentation with fundamental D
 
 ### 🔬 Research Interests
 
-`Artificial Intelligence` · `Machine Learning` · `Deep Learning` · `Healthcare AI` · `Predictive Modeling`  · `Explainable AI` · `Natural Language Processing`
+`Artificial Intelligence` · `Machine Learning` · `Deep Learning` · `Healthcare AI` · `Predictive Modeling`  · `Explainable AI` · `Natural Language Processing` · `Large Language Models`
 
 ---
 
