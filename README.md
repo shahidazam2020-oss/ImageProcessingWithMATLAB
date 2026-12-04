@@ -471,9 +471,12 @@ title('Input Image');
 MS Computer Science with specialization in Artificial Intelligence  
 Institute of Management Sciences, Peshawar, Pakistan.
 
-**My interests include artificial intelligence, machine learning, computer vision, Python development, and research-oriented computing projects.**
+My interests include artificial intelligence, machine learning, computer vision, Python development, and research-oriented computing projects.
 
-**This repository represents practical work and experimentation with fundamental Digital Image Processing concepts using MATLAB.**
+This repository represents practical work and experimentation with fundamental Digital Image Processing concepts using MATLAB.
+
+### 🔬 Research Interests
+
 
 ---
 
