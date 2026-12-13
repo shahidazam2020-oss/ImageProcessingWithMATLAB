@@ -1057,7 +1057,7 @@ Potential improvements include:
 
 ---
 
-# 👨‍💻 About the Author
+# 👨‍💻 About the Developer
 
 <p align="center">
 
